@@ -1,0 +1,82 @@
+# ===== Node.js =====
+node_modules/
+npm-debug.log
+npm-error.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# ===== Environment Variables =====
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+
+# ===== IDE & Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+
+# ===== Build & Distribution =====
+dist/
+build/
+out/
+*.tgz
+*.tar.gz
+
+# ===== Logs =====
+logs/
+*.log
+lerna-debug.log*
+
+# ===== Vercel =====
+.vercel/
+.vercel
+vercel.json.local
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Temporary Files =====
+tmp/
+temp/
+*.tmp
+.cache/
+
+# ===== Database =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Certificates =====
+*.pem
+*.key
+*.crt
+
+# ===== Testing =====
+coverage/
+.nyc_output/
+
+# ===== IDE specific =====
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ===== Development =====
+.venv
+venv/
+env/
+ENV/

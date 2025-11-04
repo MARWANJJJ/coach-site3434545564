@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "env": {
+    "DATABASE_URL": "@database_url",
+    "ADMIN_PASSWORD": "@admin_password",
+    "NODE_ENV": "production",
+    "FRONTEND_URL": "@frontend_url"
+  },
+  "buildCommand": "npm install",
+  "outputDirectory": "./",
+  "functions": {
+    "api/index.js": {
+      "memory": 1024,
+      "maxDuration": 60,
+      "runtime": "nodejs18.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/public/$1"
+    }
+  ],
+  "regions": ["iad1"],
+  "public": true
+}
